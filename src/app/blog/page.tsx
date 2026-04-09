@@ -1,5 +1,5 @@
-import { blogs } from '@/data/blogs'
 import BlogCard from '@/components/BlogCard'
+import { blogs } from '@/data/blogs'
 
 export default function Blog() {
   return (
